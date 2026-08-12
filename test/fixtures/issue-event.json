@@ -1,0 +1,14 @@
+{
+  "action": "opened",
+  "issue": {
+    "number": 12,
+    "title": "启动时报错",
+    "body": "运行 npm start 失败，版本是 1.2.0。",
+    "user": {
+      "login": "alice"
+    }
+  },
+  "repository": {
+    "full_name": "demo/zh-oss-triage-bot"
+  }
+}

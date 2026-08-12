@@ -1,0 +1,36 @@
+{
+  "name": "zh-oss-triage-bot",
+  "version": "0.1.0",
+  "description": "A GitHub Issue/PR triage bot for Chinese open-source maintainers.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "smoke": "node dist/index.js",
+    "test": "node --test dist/**/*.test.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "github-action",
+    "triage",
+    "oss",
+    "chinese",
+    "maintainer",
+    "openai"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "@actions/github": "^6.0.1",
+    "openai": "^4.104.0",
+    "yaml": "^2.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.12",
+    "typescript": "^5.5.4"
+  }
+}

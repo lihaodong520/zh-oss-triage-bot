@@ -1,0 +1,12 @@
+locale: zh-CN
+autoLabel: true
+autoComment: true
+labels:
+  bug: "type: bug"
+  feature: "type: feature"
+  docs: "type: docs"
+  question: "type: question"
+  security: "type: security"
+  maintenance: "type: maintenance"
+missingInfoLabel: "needs: info"
+maintainerTone: "friendly"

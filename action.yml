@@ -1,0 +1,29 @@
+name: "Chinese OSS Triage Bot"
+description: "Triage GitHub issues and pull requests for Chinese open-source maintainers."
+author: "Chinese OSS Maintainers"
+branding:
+  icon: "inbox"
+  color: "blue"
+inputs:
+  github-token:
+    description: "GitHub token used to comment and label issues or pull requests."
+    required: false
+    default: "${{ github.token }}"
+  openai-api-key:
+    description: "Optional OpenAI API key. If omitted, the bot falls back to deterministic rules."
+    required: false
+  openai-model:
+    description: "OpenAI model used for semantic triage."
+    required: false
+    default: "gpt-4o-mini"
+  config-path:
+    description: "Path to a triage config YAML file."
+    required: false
+    default: ".github/zh-oss-triage.yml"
+  dry-run:
+    description: "When true, print the triage result without modifying GitHub."
+    required: false
+    default: "false"
+runs:
+  using: "node20"
+  main: "dist/index.js"
